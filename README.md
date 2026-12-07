@@ -12,4 +12,4 @@ The Bank Customer Churn analysis in the data analyst projects repository is Egho
 
 ## Files
 
-- `index.html` — portfolio homepage
+- [Eghosa’s portfolio](https://goldenboyfx.github.io/EghosaOKUNBOR.github.io/)
